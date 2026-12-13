@@ -1,0 +1,31 @@
+% =====================================================================
+%  DAFTAR NOTASI -- ubah isinya
+% ---------------------------------------------------------------------
+%  Panduan 3.6.b: makna notasi pada persamaan dicantumkan di sini.
+%  Format satu baris:   $simbol$ & keterangan & satuan \\
+%  Tidak memakai persamaan? Hapus baris \input{isi/daftar-notasi}
+%  di main.tex.
+% =====================================================================
+
+\judulhalaman{DAFTAR NOTASI}{Daftar Notasi}
+
+\begin{longtable}{@{}>{\centering\arraybackslash}p{0.15\textwidth}
+                    p{0.55\textwidth}
+                    >{\centering\arraybackslash}p{0.22\textwidth}@{}}
+\toprule
+\textbf{Notasi} & \centering\textbf{Keterangan} & \textbf{Satuan} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Notasi} & \centering\textbf{Keterangan} & \textbf{Satuan} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+$P$   & Tekanan                  & Pa \\
+$F$   & Gaya                     & N \\
+$A$   & Luas permukaan           & m$^2$ \\
+$v$   & Laju alir                & m/s \\
+$a$   & Percepatan               & m/s$^2$ \\
+$\eta$ & Laju pembelajaran (\textit{learning rate}) & -- \\
+\end{longtable}

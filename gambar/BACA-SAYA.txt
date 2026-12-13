@@ -1,0 +1,18 @@
+Simpan SEMUA gambar milikmu di folder ini, lalu panggil dari teks:
+    \includegraphics[width=0.7\textwidth]{nama-file.png}
+
+Nama file khusus (opsional) yang otomatis dipakai template:
+
+  foto-penulis.jpg          pas foto 4x6 (Riwayat Penulis & sampul belakang)
+  ttd-mahasiswa.png         tanda tanganmu
+  ttd-pembimbing-1.png      tanda tangan dosen pembimbing utama
+  ttd-pembimbing-2.png      tanda tangan dosen pembimbing pendamping
+  ttd-penguji-1.png         tanda tangan dosen penguji I  (revisi proposal)
+  ttd-penguji-2.png         tanda tangan dosen penguji II (revisi proposal)
+  scan-pengesahan.pdf       hasil scan Lembar Pengesahan yang sudah
+                            ditandatangani & distempel (khusus LAPORAN)
+
+Format .jpg juga boleh untuk foto & tanda tangan. Jika file tidak ada,
+template menyediakan ruang kosong untuk tanda tangan basah.
+
+File contoh-*.png hanya contoh; boleh dihapus setelah tidak dipakai.

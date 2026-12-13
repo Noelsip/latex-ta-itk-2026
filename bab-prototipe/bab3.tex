@@ -1,0 +1,67 @@
+% =====================================================================
+%  BAB 3 DESAIN DAN IMPLEMENTASI  (Prototipe)
+% ---------------------------------------------------------------------
+%  Sub bab mengikuti Template Laporan TA ITK 2025 bentuk Prototipe.
+%  Cara menulis tabel, gambar, persamaan, dan sitasi: lihat README.md
+%  bagian "Contoh Penulisan".
+% =====================================================================
+
+\chapter{DESAIN DAN IMPLEMENTASI}
+\label{bab:desain}
+
+Bab ini berisi konsep desain, spesifikasi teknis, tahapan pembuatan, metode implementasi, dan (khusus proposal) jadwal pembuatan prototipe.
+
+\section{Konsep Desain}
+
+Jelaskan pendekatan desain serta gambaran fungsi dan bentuk rancangan, misalnya melalui diagram blok seperti pada Gambar~\ref{fig:konsep}.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{contoh-diagram-alir.png}
+  \caption{Konsep desain prototipe}
+  \label{fig:konsep}
+\end{figure}
+
+\section{Spesifikasi Teknis}
+
+Uraikan ukuran, bentuk, bahan utama, perangkat keras dan perangkat lunak, parameter teknis, serta konfigurasi komponen.
+
+\section{Tahapan Pembuatan Prototipe}
+
+Uraikan langkah pembuatan secara berurutan, mulai dari persiapan alat dan bahan, desain awal, perakitan atau pemrograman, hingga uji coba awal.
+
+\section{Metode Implementasi}
+
+Jelaskan pemilihan bahan, teknik manufaktur atau produksi, serta alat yang digunakan untuk mewujudkan prototipe.
+
+
+% ---------------------------------------------------------------------
+% RENCANA JADWAL -- hanya muncul jika \jenisdokumen = PROPOSAL
+% ---------------------------------------------------------------------
+\ifproposal
+\section{Jadwal Pembuatan Prototipe}
+
+Jadwal pembuatan prototipe disajikan pada Tabel~\ref{tab:jadwal}.
+
+\newcommand{\y}{\cellcolor{black!35}}
+\begin{table}[H]
+  \centering
+  \caption{Jadwal Pembuatan Prototipe}
+  \label{tab:jadwal}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}l*{6}{>{\centering\arraybackslash}p{0.8cm}}@{}}
+    \toprule
+    \multirow{2}{*}{\textbf{Kegiatan}} & \multicolumn{6}{c}{\textbf{Bulan ke-}} \\
+    \cmidrule(l){2-7}
+     & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} \\
+    \midrule
+    Perencanaan            & \y &    &    &    &    &    \\
+    Pengadaan bahan/alat   & \y & \y &    &    &    &    \\
+    Implementasi           &    & \y & \y & \y &    &    \\
+    Pengujian              &    &    &    & \y & \y &    \\
+    Penyusunan laporan     &    &    &    &    & \y & \y \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+\fi

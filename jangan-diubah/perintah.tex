@@ -1,0 +1,233 @@
+% =====================================================================
+%  PERINTAH.TEX -- logika otomatis dan perintah bantu
+%  (bagian dari sistem template; tidak perlu diubah)
+% =====================================================================
+
+% ---------------------------------------------------------------------
+% A. PEMERIKSAAN PILIHAN DI identitas.tex
+% ---------------------------------------------------------------------
+% Pilihan boleh ditulis huruf kecil (laporan, skripsi, ...)
+\newcommand{\jadikankapital}[1]{%
+  \uppercase\expandafter{\expandafter\def\expandafter#1\expandafter{#1}}}
+\jadikankapital\jenisdokumen
+\jadikankapital\tahapproposal
+\jadikankapital\bentukta
+
+\forcsvlist{\listadd\daftarjenis}{PROPOSAL,LAPORAN}
+\forcsvlist{\listadd\daftartahap}{PENGAJUAN,REVISI}
+\forcsvlist{\listadd\daftarbentuk}{SKRIPSI,PROYEK,PROTOTIPE}
+\newcommand{\cekidentitas}{%
+  \expandafter\ifinlist\expandafter{\jenisdokumen}{\daftarjenis}{}{%
+    \PackageError{identitas}{\string\jenisdokumen\space harus PROPOSAL atau LAPORAN}{}}%
+  \ifdefstring{\jenisdokumen}{PROPOSAL}{%
+    \expandafter\ifinlist\expandafter{\tahapproposal}{\daftartahap}{}{%
+      \PackageError{identitas}{\string\tahapproposal\space harus PENGAJUAN atau REVISI}{}}}{}%
+  \expandafter\ifinlist\expandafter{\bentukta}{\daftarbentuk}{}{%
+    \PackageError{identitas}{\string\bentukta\space harus SKRIPSI, PROYEK, atau PROTOTIPE}{}}%
+}
+\cekidentitas
+
+% ---------------------------------------------------------------------
+% B. PERCABANGAN OTOMATIS -- bisa dipakai juga di dalam teks bab
+%    \jikaproposal{teks untuk proposal}{teks untuk laporan}
+%    contoh: Penelitian ini \jikaproposal{akan dilakukan}{telah dilakukan} ...
+% ---------------------------------------------------------------------
+\newcommand{\jikaproposal}[2]{\ifdefstring{\jenisdokumen}{PROPOSAL}{#1}{#2}}
+\newcommand{\jikalaporan}[2]{\ifdefstring{\jenisdokumen}{LAPORAN}{#1}{#2}}
+\newcommand{\jikarevisi}[2]{\ifdefstring{\tahapproposal}{REVISI}{#1}{#2}}
+\newcommand{\jikaskripsi}[2]{\ifdefstring{\bentukta}{SKRIPSI}{#1}{#2}}
+\newcommand{\jikaproyek}[2]{\ifdefstring{\bentukta}{PROYEK}{#1}{#2}}
+\newcommand{\jikaprototipe}[2]{\ifdefstring{\bentukta}{PROTOTIPE}{#1}{#2}}
+
+% Versi \if...\fi (dipakai di main.tex; aman untuk \input file
+% yang berisi kode program/verbatim)
+\newif\ifproposal \ifdefstring{\jenisdokumen}{PROPOSAL}{\proposaltrue}{\proposalfalse}
+\newif\ifrevisi   \ifdefstring{\tahapproposal}{REVISI}{\revisitrue}{\revisifalse}
+
+% Nama bentuk TA (Skripsi/Proyek/Prototipe), versi huruf kecil, dan
+% folder bab yang dipakai -- ditetapkan sekali agar bisa dipakai di mana saja
+\ifdefstring{\bentukta}{SKRIPSI}{%
+  \def\namabentukta{Skripsi}\def\namabentuktakecil{skripsi}\def\folderbab{skripsi}}{}
+\ifdefstring{\bentukta}{PROYEK}{%
+  \def\namabentukta{Proyek}\def\namabentuktakecil{proyek}\def\folderbab{proyek}}{}
+\ifdefstring{\bentukta}{PROTOTIPE}{%
+  \def\namabentukta{Prototipe}\def\namabentuktakecil{prototipe}\def\folderbab{prototipe}}{}
+
+% Label pembimbing pada Lembar Pengesahan (mengikuti template resmi)
+\newcommand{\labelpembimbingsatu}{\jikaproyek{Pembimbing Utama}{Pembimbing I}}
+\newcommand{\labelpembimbingdua}{\jikaproyek{Pembimbing Pendamping}{Pembimbing II}}
+
+% ---------------------------------------------------------------------
+% C. JUDUL HALAMAN BAGIAN AWAL & AKHIR
+%    \judulhalaman{JUDUL DI HALAMAN}{Teks di Daftar Isi}
+% ---------------------------------------------------------------------
+\newcommand{\judulhalaman}[2]{%
+  \cleardoublepage
+  \phantomsection
+  \addcontentsline{toc}{chapter}{#2}%
+  \thispagestyle{plain}%
+  \judulmanual{#1}%
+}
+
+% ---------------------------------------------------------------------
+% D. TANDA TANGAN
+%    Gambar tanda tangan disimpan di folder gambar/ dengan nama
+%      ttd-mahasiswa, ttd-pembimbing-1, ttd-pembimbing-2,
+%      ttd-penguji-1, ttd-penguji-2   (.png atau .jpg)
+%    Jika file tidak ada, disediakan ruang kosong untuk tanda tangan basah.
+% ---------------------------------------------------------------------
+\newlength{\tinggittd}
+\setlength{\tinggittd}{2cm}
+\newcommand{\ttd}[1]{%
+  \parbox[c][\tinggittd][c]{\linewidth}{\centering
+    \IfFileExists{gambar/ttd-#1.png}{%
+      \includegraphics[height=0.85\tinggittd,width=0.9\linewidth,keepaspectratio]{gambar/ttd-#1.png}}{%
+    \IfFileExists{gambar/ttd-#1.jpg}{%
+      \includegraphics[height=0.85\tinggittd,width=0.9\linewidth,keepaspectratio]{gambar/ttd-#1.jpg}}{}}}%
+}
+
+% Blok tanda tangan: \bloktandatangan{jabatan}{file ttd}{nama}{NIP}
+\newcommand{\bloktandatangan}[4]{%
+  \begin{minipage}[t]{0.46\textwidth}
+    \centering\singlespacing
+    #1\par
+    \ttd{#2}\par
+    #3\par
+    \ifx\relax#4\relax\else NIP. #4\par\fi
+  \end{minipage}%
+}
+
+% ---------------------------------------------------------------------
+% E. SUMBER GAMBAR/TABEL (Panduan 3.5.i)
+%    Letakkan \sumber{...} setelah \caption (gambar) atau setelah tabel.
+%    contoh: \sumber{\citet{Bird2024}, telah diolah}
+% ---------------------------------------------------------------------
+\newcommand{\sumber}[1]{%
+  \par\vspace{2pt}{\centering\small Sumber: #1\par}}
+% Catatan kaki tabel gaya template:  \catatantabel{*) Aisyah, 2010}
+\newcommand{\catatantabel}[1]{%
+  \par\vspace{2pt}{\raggedright\small #1\par}}
+
+% ---------------------------------------------------------------------
+% F. ISTILAH ASING (Panduan 3.2.c) -- cetak miring
+%    \istilah{machine learning}  ==  \textit{machine learning}
+% ---------------------------------------------------------------------
+\newcommand{\istilah}[1]{\textit{#1}}
+
+% ---------------------------------------------------------------------
+% G. ABSTRAK (satu paragraf, 200--350 kata, spasi 1, maks. 5 kata kunci)
+% ---------------------------------------------------------------------
+\newcommand{\barisidentitas}[2]{#1 & : & #2 \\}
+\newenvironment{abstrak}{%
+  \cleardoublepage
+  \phantomsection
+  \addcontentsline{toc}{chapter}{Abstrak}%
+  \thispagestyle{plain}%
+  \vspace*{-12pt}%
+  \begin{center}
+    {\fontsize{14}{17}\selectfont\bfseries\MakeUppercase{\judul}\par}
+  \end{center}
+  \vspace{12pt}
+  {\singlespacing\noindent
+  \begin{tabularx}{\textwidth}{@{}l@{\hspace{0.6em}}c@{\hspace{0.6em}}>{\raggedright\arraybackslash}X@{}}
+    \barisidentitas{Nama Mahasiswa}{\namamahasiswa}
+    \barisidentitas{NIM}{\nim}
+    \barisidentitas{Dosen Pembimbing Utama}{\pembimbingsatu}
+    \barisidentitas{Dosen Pembimbing Pendamping}{\pembimbingdua}
+  \end{tabularx}\par}
+  \vspace{18pt}
+  \begin{center}
+    {\fontsize{14}{17}\selectfont\bfseries ABSTRAK\par}
+  \end{center}
+  \vspace{6pt}
+  \singlespacing
+}{%
+  \par\onehalfspacing
+}
+
+% (menimpa lingkungan abstract bawaan kelas report)
+\let\abstract\relax\let\endabstract\relax
+\newenvironment{abstract}{%
+  \cleardoublepage
+  \phantomsection
+  \addcontentsline{toc}{chapter}{\textit{Abstract}}%
+  \thispagestyle{plain}%
+  \begin{otherlanguage}{english}%
+  \vspace*{-12pt}%
+  \begin{center}
+    {\fontsize{14}{17}\selectfont\bfseries\itshape\MakeUppercase{\judulinggris}\par}
+  \end{center}
+  \vspace{12pt}
+  {\singlespacing\itshape\noindent
+  \begin{tabularx}{\textwidth}{@{}l@{\hspace{0.6em}}c@{\hspace{0.6em}}>{\raggedright\arraybackslash}X@{}}
+    \barisidentitas{By}{\namamahasiswa}
+    \barisidentitas{Student Identity Number}{\nim}
+    \barisidentitas{Supervisor}{\pembimbingsatu}
+    \barisidentitas{Co-supervisor}{\pembimbingdua}
+  \end{tabularx}\par}
+  \vspace{18pt}
+  \begin{center}
+    {\fontsize{14}{17}\selectfont\bfseries\itshape ABSTRACT\par}
+  \end{center}
+  \vspace{6pt}
+  \singlespacing\itshape
+}{%
+  \par\end{otherlanguage}\onehalfspacing
+}
+
+% \katakunci{...} di dalam abstrak, \keywords{...} di dalam abstract
+\newcommand{\katakunci}[1]{%
+  \par\vspace{12pt}\noindent\textbf{Kata kunci:} #1\par}
+\newcommand{\keywords}[1]{%
+  \par\vspace{12pt}\noindent\textbf{Keywords:} #1\par}
+
+% ---------------------------------------------------------------------
+% H. LAMPIRAN
+%    \lampiran{A}{Judul Lampiran}  -> halaman baru berjudul
+%    "LAMPIRAN A" + judul; gambar/tabel/persamaan bernomor A.1, A.2, ...
+% ---------------------------------------------------------------------
+\newcommand{\lampiran}[2]{%
+  \cleardoublepage
+  \phantomsection
+  \addcontentsline{toc}{chapter}{LAMPIRAN #1\ifx\relax#2\relax\else\ #2\fi}%
+  \thispagestyle{plain}%
+  \judulmanual{LAMPIRAN #1\ifx\relax#2\relax\else\\[2pt]\MakeUppercase{#2}\fi}%
+  \renewcommand{\thefigure}{#1.\arabic{figure}}%
+  \renewcommand{\thetable}{#1.\arabic{table}}%
+  \renewcommand{\theequation}{#1.\arabic{equation}}%
+  \renewcommand{\thelstlisting}{#1.\arabic{lstlisting}}%
+  \setcounter{figure}{0}\setcounter{table}{0}%
+  \setcounter{equation}{0}\setcounter{lstlisting}{0}%
+}
+
+% ---------------------------------------------------------------------
+% I. LATAR HALAMAN PENUH (untuk sampul)
+% ---------------------------------------------------------------------
+\newcommand{\latarhalaman}[1]{%
+  \AddToShipoutPictureBG*{\AtPageLowerLeft{%
+    \includegraphics[width=\paperwidth,height=\paperheight]{#1}}}}
+
+% Huruf Arial (Helvetica) untuk sampul sesuai template sampul ITK
+\newcommand{\hurufsampul}{\fontfamily{phv}\selectfont}
+
+% ---------------------------------------------------------------------
+% J. DAFTAR ISI/GAMBAR/TABEL dan DAFTAR PUSTAKA
+% ---------------------------------------------------------------------
+\newcommand{\daftarisi}{%
+  \cleardoublepage\phantomsection
+  \addcontentsline{toc}{chapter}{Daftar Isi}\tableofcontents
+  \cleardoublepage\phantomsection
+  \addcontentsline{toc}{chapter}{Daftar Gambar}\listoffigures
+  \cleardoublepage\phantomsection
+  \addcontentsline{toc}{chapter}{Daftar Tabel}\listoftables
+}
+\newcommand{\daftarpustaka}{%
+  \cleardoublepage\phantomsection
+  \addcontentsline{toc}{chapter}{DAFTAR PUSTAKA}%
+  \begingroup
+    \renewcommand{\bibsection}{\judulmanual{DAFTAR PUSTAKA}}%
+    \raggedright
+    \bibliographystyle{jangan-diubah/harvard-itk}%
+    \bibliography{daftar-pustaka}%
+  \endgroup
+}

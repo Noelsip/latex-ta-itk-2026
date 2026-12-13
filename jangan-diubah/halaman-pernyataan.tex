@@ -1,0 +1,251 @@
+% =====================================================================
+%  HALAMAN PERSETUJUAN / PERNYATAAN / PENGESAHAN
+%  Dipilih otomatis dari identitas.tex:
+%    PROPOSAL + PENGAJUAN -> Lembar Persetujuan (dosen pembimbing)
+%    PROPOSAL + REVISI    -> Lembar Persetujuan (pembimbing + penguji)
+%    LAPORAN              -> Pernyataan Orisinalitas, Persetujuan
+%                            Publikasi, dan Lembar Pengesahan
+%  Teks mengikuti Template Laporan TA ITK 2025.
+%  Bagian dari sistem template; tidak perlu diubah.
+% =====================================================================
+
+\ifproposal
+\ifrevisi
+% ---------------------------------------------------------------------
+% LEMBAR PERSETUJUAN -- REVISI PROPOSAL
+% ---------------------------------------------------------------------
+\judulhalaman{LEMBAR PERSETUJUAN}{Lembar Persetujuan}
+\vspace{-10pt}
+\begin{center}(KHUSUS REVISI PROPOSAL TUGAS AKHIR)\end{center}
+
+\vspace{6pt}
+
+\noindent Proposal Tugas Akhir dengan judul:
+
+\vspace{10pt}
+\begin{center}
+  \begin{minipage}{0.9\textwidth}
+    \centering\singlespacing
+    \textbf{``\MakeUppercase{\judul}''}
+  \end{minipage}
+\end{center}
+\vspace{10pt}
+
+\noindent Yang disusun oleh:
+
+\begin{center}
+  \begin{minipage}{0.5\textwidth}
+    \centering\singlespacing
+    \ttd{mahasiswa}\par
+    \namamahasiswa\par
+    NIM. \nim
+  \end{minipage}
+\end{center}
+
+\vspace{12pt}
+
+\noindent Telah diperiksa dan disetujui oleh tim penguji:
+
+\vspace{12pt}
+
+\noindent
+\bloktandatangan{Dosen Pembimbing Utama}{pembimbing-1}{\pembimbingsatu}{\nippembimbingsatu}%
+\hfill
+\bloktandatangan{Dosen Pembimbing Pendamping}{pembimbing-2}{\pembimbingdua}{\nippembimbingdua}
+
+\vspace{24pt}
+
+\noindent
+\bloktandatangan{Dosen Penguji I}{penguji-1}{\pengujisatu}{\nippengujisatu}%
+\hfill
+\bloktandatangan{Dosen Penguji II}{penguji-2}{\pengujidua}{\nippengujidua}
+
+\else
+% ---------------------------------------------------------------------
+% LEMBAR PERSETUJUAN -- PENGAJUAN PROPOSAL
+% ---------------------------------------------------------------------
+\judulhalaman{LEMBAR PERSETUJUAN}{Lembar Persetujuan}
+% Jika prodimu meminta keterangan tambahan, hapus tanda % baris berikut:
+% \vspace{-10pt}\begin{center}(KHUSUS PENGAJUAN PROPOSAL TUGAS AKHIR)\end{center}
+
+\vspace{12pt}
+
+\noindent Proposal Tugas Akhir dengan judul:
+
+\vspace{12pt}
+\begin{center}
+  \begin{minipage}{0.9\textwidth}
+    \centering\singlespacing
+    \textbf{``\MakeUppercase{\judul}''}
+  \end{minipage}
+\end{center}
+\vspace{12pt}
+
+\noindent Yang disusun oleh:
+
+\begin{center}
+  \begin{minipage}{0.5\textwidth}
+    \centering\singlespacing
+    \ttd{mahasiswa}\par
+    \namamahasiswa\par
+    NIM. \nim
+  \end{minipage}
+\end{center}
+
+\vspace{18pt}
+
+\noindent Telah diperiksa dan disetujui oleh dosen pembimbing:
+
+\vspace{18pt}
+
+\noindent
+\bloktandatangan{Dosen Pembimbing Utama}{pembimbing-1}{\pembimbingsatu}{\nippembimbingsatu}%
+\hfill
+\bloktandatangan{Dosen Pembimbing Pendamping}{pembimbing-2}{\pembimbingdua}{\nippembimbingdua}
+
+\fi
+\else
+% ---------------------------------------------------------------------
+% PERNYATAAN ORISINALITAS TUGAS AKHIR
+% ---------------------------------------------------------------------
+\judulhalaman{PERNYATAAN ORISINALITAS TUGAS AKHIR}{Pernyataan Orisinalitas Tugas Akhir}
+
+\vspace{12pt}
+
+Dengan ini saya menyatakan bahwa isi sebagian maupun keseluruhan Tugas
+Akhir saya dengan judul \textbf{\judul} adalah benar-benar hasil karya
+intelektual mandiri, diselesaikan tanpa menggunakan bahan-bahan yang tidak
+diizinkan dan bukan merupakan karya pihak lain yang saya akui sebagai karya
+sendiri. Semua referensi yang dikutip maupun dirujuk telah ditulis secara
+lengkap pada daftar pustaka. Apabila ternyata pernyataan ini tidak benar,
+saya bersedia menerima sanksi sesuai peraturan yang berlaku.
+
+\vspace{36pt}
+
+\noindent\hspace{0.42\textwidth}%
+\begin{minipage}[t]{0.5\textwidth}
+  \singlespacing
+  Balikpapan, \hspace{1.2cm}\bulantahun\par
+  \vspace{6pt}
+  \fbox{\parbox[c][2.2cm][c]{3.2cm}{\centering\small Materai\\[2pt] Rp10.000}}\par
+  \vspace{6pt}
+  \namamahasiswa\par
+  NIM. \nim
+\end{minipage}
+
+% ---------------------------------------------------------------------
+% PERNYATAAN PERSETUJUAN PUBLIKASI
+% ---------------------------------------------------------------------
+\judulhalaman{PERNYATAAN PERSETUJUAN PUBLIKASI TUGAS AKHIR\\
+UNTUK KEPENTINGAN AKADEMIS}{Persetujuan Publikasi Tugas Akhir untuk Kepentingan Akademis}
+
+\noindent Sebagai sivitas akademik Institut Teknologi Kalimantan, saya yang
+bertanda tangan di bawah ini:
+
+\vspace{4pt}
+\noindent
+\begin{tabular}{@{}p{0.25\textwidth}@{}p{0.04\textwidth}@{}p{0.68\textwidth}@{}}
+Nama          & : & \namamahasiswa \\
+NIM           & : & \nim \\
+Program Studi & : & \prodi \\
+Jurusan       & : & \jurusan \\
+Fakultas      & : & \fakultas \\
+\end{tabular}
+\vspace{4pt}
+
+\noindent demi pengembangan ilmu pengetahuan, menyetujui untuk memberikan
+kepada Institut Teknologi Kalimantan Hak Bebas Royalti Non-eksklusif
+(\textit{Non-exclusive Royalty Free Right}) atas karya ilmiah saya yang
+berjudul:
+
+\begin{center}
+  \begin{minipage}{0.9\textwidth}
+    \centering\singlespacing\textbf{\judul}
+  \end{minipage}
+\end{center}
+
+\noindent beserta perangkat yang ada (jika diperlukan). Dengan Hak Bebas
+Royalti Non-eksklusif ini, Institut Teknologi Kalimantan berhak menyimpan,
+mengalihmediakan, mengelola dalam bentuk pangkalan data
+(\textit{database}), merawat, dan memublikasikan tugas akhir saya selama
+tetap mencantumkan nama saya sebagai penulis/pencipta dan sebagai pemilik
+Hak Cipta.
+
+Demikian pernyataan ini saya buat dengan sebenarnya.
+
+\vspace{24pt}
+
+\noindent\hspace{0.42\textwidth}%
+\begin{minipage}[t]{0.5\textwidth}
+  \singlespacing
+  Balikpapan, \hspace{1.2cm}\bulantahun\par
+  \ttd{mahasiswa}\par
+  \namamahasiswa\par
+  NIM. \nim
+\end{minipage}
+
+% ---------------------------------------------------------------------
+% LEMBAR PENGESAHAN
+%   Panduan 3.1.e: pada file digital, lembar ini harus hasil scan yang
+%   sudah ditandatangani & distempel Fakultas. Simpan scan sebagai
+%   gambar/scan-pengesahan.pdf -> draf di bawah otomatis diganti.
+% ---------------------------------------------------------------------
+\IfFileExists{gambar/scan-pengesahan.pdf}{%
+  % ---------- versi hasil scan ----------
+  \cleardoublepage
+  \phantomsection
+  \addcontentsline{toc}{chapter}{Lembar Pengesahan}%
+  \includepdf[pages=1, pagecommand={\thispagestyle{plain}\tanpawatermark}]%
+             {gambar/scan-pengesahan.pdf}%
+}{%
+  % ---------- versi draf (untuk dicetak & ditandatangani) ----------
+  \judulhalaman{LEMBAR PENGESAHAN}{Lembar Pengesahan}
+  \tanpawatermark
+  \begin{center}
+    \singlespacing
+    TUGAS AKHIR\\
+    Disusun untuk memenuhi syarat memperoleh gelar\\
+    \gelar\\
+    pada\\
+    Program Studi S-1 \prodi\\
+    Jurusan \jurusan\\
+    Fakultas \fakultas\\
+    Institut Teknologi Kalimantan
+
+    \vspace{16pt}
+    Judul Tugas Akhir:
+
+    \vspace{10pt}
+    {\fontsize{14}{17}\selectfont\bfseries\MakeUppercase{\judul}\par}
+
+    \vspace{12pt}
+    Oleh:\\[4pt]
+    \namamahasiswa\\
+    NIM. \nim
+  \end{center}
+
+  \vspace{12pt}
+  \noindent Disetujui oleh Tim Penguji Tugas Akhir:
+
+  \vspace{6pt}
+  \begingroup
+  \renewcommand{\arraystretch}{1}
+  \noindent
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}p{0.04\textwidth}>{\raggedright\arraybackslash}p{0.5\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}p{0.17\textwidth}@{}}
+    1. & \pembimbingsatu & \labelpembimbingsatu  & \dotfill \\[30pt]
+    2. & \pembimbingdua  & \labelpembimbingdua   & \dotfill \\[30pt]
+    3. & \pengujisatu    & Penguji I             & \dotfill \\[30pt]
+    4. & \pengujidua     & Penguji II            & \dotfill \\
+  \end{tabular}
+  \endgroup
+
+  \vfill
+  \begin{center}
+    \singlespacing
+    \MakeUppercase{Balikpapan}\\
+    \textbf{\MakeUppercase{\bulantahun}}
+  \end{center}
+}
+
+\fi

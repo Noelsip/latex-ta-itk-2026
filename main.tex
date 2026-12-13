@@ -1,0 +1,47 @@
+% =====================================================================
+%  TEMPLATE LaTeX TUGAS AKHIR ITK 2026
+%  File ini yang dikompilasi. Isinya TIDAK perlu diubah.
+%
+%  Yang kamu ubah hanya:
+%    1. identitas.tex          -> data diri dan pilihan dokumen
+%    2. folder isi/            -> kata pengantar, abstrak, bab, lampiran
+%    3. daftar-pustaka.bib     -> referensi
+%    4. folder gambar/         -> gambar, foto, tanda tangan
+%  Panduan lengkap: README.md
+% =====================================================================
+
+\input{identitas}
+\input{jangan-diubah/kelas}          % kertas A4, 12 pt, satu sisi / bolak-balik
+
+\begin{document}
+
+% ---------------- SAMPUL ----------------
+\input{jangan-diubah/sampul}
+
+% ---------------- BAGIAN AWAL (i, ii, iii, ...) ----------------
+\bagianawal
+\input{jangan-diubah/halaman-pernyataan}    % persetujuan / orisinalitas, publikasi, pengesahan
+\input{isi/kata-pengantar}
+\input{isi/abstrak}
+\daftarisi                                  % daftar isi, gambar, tabel
+\input{isi/daftar-notasi}
+
+% ---------------- BAGIAN ISI (1, 2, 3, ...) ----------------
+\bagianisi
+\input{isi/bab1}
+\input{isi/bab2}
+\input{isi/bab3}
+\ifproposal\else       % BAB 4 dan BAB 5 hanya ada di LAPORAN
+  \input{isi/bab4}
+  \input{isi/bab5}
+\fi
+
+% ---------------- BAGIAN AKHIR ----------------
+\daftarpustaka
+\input{isi/lampiran}
+\ifproposal\else       % hanya ada di LAPORAN
+  \input{isi/riwayat-penulis}
+  \input{jangan-diubah/sampul-belakang}
+\fi
+
+\end{document}

@@ -1,0 +1,9 @@
+Folder ini berisi kerangka BAB 1 sampai BAB 5 untuk TA bentuk PROYEK
+(sesuai Template Laporan TA ITK 2025).
+
+Jika TA-mu berbentuk PROYEK:
+  1. Salin bab1.tex sampai bab5.tex dari folder ini ke folder isi/
+     (timpa file yang sudah ada).
+  2. Di identitas.tex, ubah \bentukta menjadi {PROYEK}.
+
+Jika TA-mu bukan PROYEK, folder ini boleh dihapus.

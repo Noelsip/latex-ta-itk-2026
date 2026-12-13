@@ -1,0 +1,114 @@
+% =====================================================================
+%  BAB 1 PENDAHULUAN  (Skripsi)
+% ---------------------------------------------------------------------
+%  Isi wajib (Panduan 1.2.1 & Template Skripsi): latar belakang, rumusan
+%  masalah, tujuan, manfaat, batasan penelitian, dan kerangka penelitian
+%  (state of the art dalam bentuk mind map atau fishbone diagram).
+%
+%  Teks contoh di bawah boleh dihapus seluruhnya. Perhatikan cara
+%  menulis perintah LaTeX-nya; komentar "CONTOH" menjelaskan fungsinya.
+% =====================================================================
+
+% Judul bab ditulis dengan HURUF KAPITAL agar Daftar Isi juga kapital
+\chapter{PENDAHULUAN}
+\label{bab:pendahuluan}
+
+Bab ini berisi deskripsi singkat isi BAB 1, yaitu latar belakang, rumusan
+masalah, tujuan penelitian, manfaat penelitian, batasan penelitian, dan
+kerangka penelitian. Penjelasan disusun secara singkat, lengkap, dan mudah
+dipahami pembaca.
+
+% CONTOH: \section{...} = sub bab (1.1), \subsection{...} = sub-sub bab (1.1.1)
+\section{Latar Belakang}
+\label{sec:latar-belakang}
+
+Latar belakang menyajikan konteks penelitian, alasan penelitian dilakukan,
+dan hal yang mengarahkan penelitian. Bagian ini memuat studi awal serta
+teori utama yang relevan dan terbaru sehingga mengerucut pada suatu
+persoalan yang kemudian dirumuskan sebagai rumusan masalah.
+
+% CONTOH SITASI (gaya Harvard, kunci diambil dari pustaka/daftar-pustaka.bib)
+%   \citep{kunci}        -> (LeCun dkk, 2015)        sitasi dalam kurung
+%   \citet{kunci}        -> LeCun dkk (2015)         nama sebagai subjek kalimat
+%   \citep{k1,k2}        -> (LeCun dkk, 2015; Bird dan Lotfi, 2024)
+%   \citep[hal.~5]{k1}   -> (LeCun dkk, 2015, hal. 5)
+Perkembangan \textit{deep learning} telah mendorong kemajuan pesat di
+berbagai bidang \citep{LeCun2015}. \citet{Bird2024} menunjukkan bahwa
+citra hasil kecerdasan buatan semakin sulit dibedakan dari citra asli.
+Dua sumber sekaligus dapat dikutip dalam satu kurung
+\citep{LeCun2015,Goodfellow2016}.
+
+% CONTOH istilah asing: \textit{...} atau \istilah{...} (sama saja)
+Istilah asing yang belum memiliki padanan baku dicetak miring, misalnya
+\istilah{learning rate}. Apabila padanannya tersedia, istilah bahasa
+Indonesia yang digunakan dan istilah asing dituliskan dalam kurung pada
+penyebutan pertama, misalnya laju pembelajaran (\textit{learning rate}).
+
+% CONTOH teks yang berbeda otomatis antara proposal dan laporan
+Penelitian ini \jikaproposal{akan dilaksanakan}{telah dilaksanakan} di
+Program Studi \prodi, Institut Teknologi Kalimantan.
+
+\section{Rumusan Masalah}
+
+Rumusan masalah ditulis secara jelas, tajam, dan menyeluruh, disertai
+landasan dari studi pendahuluan maupun teori utama. Rumusan masalah
+dijelaskan dalam bentuk poin sebagai berikut.
+
+% CONTOH daftar bernomor (1., 2., 3.). Untuk butir: ganti enumerate -> itemize
+\begin{enumerate}
+  \item Rumusan masalah pertama.
+  \item Rumusan masalah kedua.
+  \item Dan seterusnya.
+\end{enumerate}
+
+\section{Tujuan Penelitian}
+
+Tujuan penelitian dinyatakan secara singkat dan jelas sesuai dengan
+rumusan masalah. Tujuan penelitian dijelaskan dalam bentuk poin sebagai
+berikut.
+
+\begin{enumerate}
+  \item Tujuan penelitian pertama.
+  \item Tujuan penelitian kedua.
+\end{enumerate}
+
+\section{Manfaat Penelitian}
+
+Manfaat penelitian berisi kegunaan atau dampak yang diharapkan dari hasil
+penelitian dan dijelaskan dalam bentuk poin.
+
+\begin{enumerate}
+  \item Manfaat penelitian pertama.
+  \item Manfaat penelitian kedua.
+\end{enumerate}
+
+\section{Batasan Penelitian}
+
+Batasan penelitian menjelaskan ruang lingkup yang sengaja ditetapkan agar
+penelitian lebih fokus, terarah, dan dapat diselesaikan sesuai waktu serta
+sumber daya yang tersedia.
+
+\begin{enumerate}
+  \item Batasan pertama.
+  \item Batasan kedua.
+\end{enumerate}
+
+\section{Kerangka Penelitian}
+
+Kerangka penelitian menjelaskan \textit{state of the art} dan kaitannya
+dengan penelitian yang diusulkan sehingga keterbaruan (\textit{novelty})
+penelitian terlihat jelas. Kerangka penelitian dapat disajikan dalam
+bentuk \textit{mind map} atau diagram \textit{fishbone} seperti pada
+Gambar~\ref{fig:kerangka}.
+
+% CONTOH GAMBAR -- lihat juga BAB 2 dan BAB 4
+%   [H]       = letakkan persis di sini (tidak berpindah)
+%   width=... = lebar gambar (0.8\textwidth = 80% lebar teks)
+%   \label    = nama untuk dirujuk dengan Gambar~\ref{...}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{contoh-diagram-alir.png}
+  \caption{Kerangka penelitian (ganti dengan \textit{mind map} atau
+           diagram \textit{fishbone} milikmu)}
+  \label{fig:kerangka}
+\end{figure}

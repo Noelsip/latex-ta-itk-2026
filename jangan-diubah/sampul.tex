@@ -1,0 +1,104 @@
+% =====================================================================
+%  SAMPUL -- mengikuti Template Cover TA ITK (s.itk.ac.id/cover_ta)
+%   Halaman 1 : Halaman Sampul   (latar: jangan-diubah/latar-sampul-depan.png)
+%   Halaman 2 : Halaman Judul    (latar: jangan-diubah/latar-halaman-judul.png)
+%  Huruf Arial: jenis dokumen & judul 16 pt tebal, nama 12 pt tebal,
+%  lainnya 12 pt. Semua isian diambil otomatis dari identitas.tex.
+%  Bagian dari sistem template; tidak perlu diubah.
+% =====================================================================
+
+% ---------------------------------------------------------------------
+% HALAMAN 1 -- HALAMAN SAMPUL
+% ---------------------------------------------------------------------
+\begin{titlepage}
+\thispagestyle{empty}
+\tanpawatermark
+\latarhalaman{jangan-diubah/latar-sampul-depan.png}
+\hurufsampul
+
+% Lewati pita biru berlogo di bagian atas gambar latar
+\vspace*{3.5cm}
+
+\begin{center}
+{\fontsize{16}{20}\selectfont\bfseries
+ \jenisdokumen\\[4pt]
+ TUGAS AKHIR \bentukta\par}
+
+\vspace{1.2cm}
+
+{\fontsize{16}{20}\selectfont\bfseries
+ \MakeUppercase{\judul}\par}
+
+\vspace{1.5cm}
+
+{\fontsize{12}{14}\selectfont\bfseries \MakeUppercase{\namamahasiswa}\par}
+\vspace{2pt}
+{\fontsize{12}{14}\selectfont NIM. \nim\par}
+
+\vfill
+
+{\fontsize{12}{14}\selectfont
+ PROGRAM STUDI \MakeUppercase{\prodi}\\
+ Jurusan \jurusan\\
+ Fakultas \fakultas\\
+ Institut Teknologi Kalimantan\\
+ Balikpapan, \tahun\par}
+
+\vspace{1cm}
+\end{center}
+\end{titlepage}
+
+% ---------------------------------------------------------------------
+% HALAMAN 2 -- HALAMAN JUDUL
+% ---------------------------------------------------------------------
+\cleardoublepage
+\begin{titlepage}
+\thispagestyle{empty}
+\tanpawatermark
+\latarhalaman{jangan-diubah/latar-halaman-judul.png}
+\hurufsampul
+
+\vspace*{3.5cm}
+
+\begin{center}
+{\fontsize{16}{20}\selectfont\bfseries
+ \jenisdokumen\\[4pt]
+ TUGAS AKHIR \bentukta\par}
+
+\vspace{1.5cm}
+
+{\fontsize{16}{20}\selectfont\bfseries
+ \MakeUppercase{\judul}\par}
+
+\vspace{1.5cm}
+
+{\fontsize{12}{14}\selectfont
+ Disusun untuk memenuhi salah satu syarat kelulusan\\
+ memperoleh Gelar \gelar\par}
+
+\vspace{1.5cm}
+
+{\fontsize{12}{14}\selectfont\bfseries \MakeUppercase{\namamahasiswa}\par}
+\vspace{2pt}
+{\fontsize{12}{14}\selectfont NIM. \nim\par}
+
+\vspace{1cm}
+
+{\fontsize{12}{14}\selectfont Dosen Pembimbing\par}
+\vspace{4pt}
+{\fontsize{12}{14}\selectfont\bfseries
+ \pembimbingsatu\\[2pt]
+ \pembimbingdua\par}
+
+\vfill
+
+{\fontsize{12}{14}\selectfont
+ PROGRAM STUDI \MakeUppercase{\prodi}\\
+ Jurusan \jurusan\\
+ Fakultas \fakultas\\
+ Institut Teknologi Kalimantan\\
+ Balikpapan, \tahun\par}
+
+\vspace{1cm}
+\end{center}
+\end{titlepage}

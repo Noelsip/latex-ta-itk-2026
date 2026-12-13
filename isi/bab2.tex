@@ -1,0 +1,111 @@
+% =====================================================================
+%  BAB 2 TINJAUAN PUSTAKA  (Skripsi)
+% ---------------------------------------------------------------------
+%  Isi wajib: dasar teori dan kajian referensi ilmiah, termasuk
+%  penelitian terdahulu (perbandingan metode dan hasil).
+%  Bab ini berisi CONTOH TABEL, GAMBAR BERSUMBER, dan PERSAMAAN.
+% =====================================================================
+
+\chapter{TINJAUAN PUSTAKA}
+\label{bab:tinjauan-pustaka}
+
+Bab ini berisi deskripsi singkat isi BAB 2, yaitu Pustaka/Teori I,
+Pustaka/Teori II, Pustaka/Teori III, dan penelitian terdahulu.
+
+\section{Pustaka/Teori I}
+
+Contoh sitasi satu penulis \citep{Smith2017}, dua penulis
+\citep{Bird2024}, dan lebih dari dua penulis \citep{LeCun2015}. Setiap
+tabel wajib diacu di dalam naskah, misalnya Tabel~\ref{tab:contoh}.
+
+% CONTOH TABEL
+%  - Judul tabel DI ATAS tabel (\caption sebelum tabular), rata tengah.
+%  - Garis memakai \toprule, \midrule, \bottomrule (gaya template ITK).
+%  - Isi tabel otomatis spasi 1; ukuran huruf boleh diperkecil, minimal
+%    8 pt (\small = 11 pt, \footnotesize = 10 pt, \scriptsize = 8 pt).
+%  - Sumber tabel ditulis di bawah tabel dengan \catatantabel{...}.
+\begin{table}[H]
+  \centering
+  \caption{Contoh Penulisan Tabel dengan Format Huruf Kapital di Setiap Kata}
+  \label{tab:contoh}
+  \begin{tabular}{lccc}
+    \toprule
+    \textbf{Senyawa} & \textbf{Rumus Molekul} & \makecell{\textbf{Berat Molekul}\\\textbf{(g/mol)}} & \makecell{\textbf{Titik Didih}\\\textbf{pada 1 atm ($^\circ$C)}} \\
+    \midrule
+    $\alpha$-Humulene     & C$_{15}$H$_{24}$   & 204 & 166--168 \\
+    $\alpha$-Copaene      & C$_{15}$H$_{24}$   & 204 & 246--251 \\
+    Patchouli Alcohol     & C$_{15}$H$_{26}$O  & 222 & 287--288 \\
+    \bottomrule
+  \end{tabular}
+  \catatantabel{*) Nama Penulis, 2010}
+\end{table}
+
+\section{Pustaka/Teori II}
+
+Gambar yang dikutip dari sumber lain wajib dituliskan sumbernya di bawah
+nomor dan judul gambar, seperti pada Gambar~\ref{fig:contoh-sumber}. Jika
+gambar telah diolah, tambahkan keterangan ``telah diolah''.
+
+% CONTOH GAMBAR BERSUMBER
+%  - Judul gambar DI BAWAH gambar, rata tengah, spasi 1.
+%  - Gambar tidak boleh diberi bingkai/kotak.
+%  - Sumber cukup ditulis di dalam judul (seperti template), atau
+%    sebagai baris terpisah dengan \sumber{...}.
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{contoh-grafik-a.png}
+  \caption{Contoh grafik akurasi pelatihan dan validasi \citep[telah diolah]{Smith2017}}
+  \label{fig:contoh-sumber}
+\end{figure}
+
+\section{Pustaka/Teori III}
+
+Sub bab dapat dibagi lagi menjadi sub-sub bab seperti contoh berikut.
+
+\subsection{Pustaka III Bagian 1}
+
+% CONTOH PERSAMAAN
+%  - Nomor (bab.urutan) otomatis di kanan, misal (2.1).
+%  - Wajib diacu di naskah: persamaan~\eqref{eq:tekanan}.
+%  - Makna setiap notasi dicantumkan di Daftar Notasi.
+Tekanan dihitung menggunakan persamaan~\eqref{eq:tekanan}.
+\begin{equation}
+  P = \frac{F}{A}
+  \label{eq:tekanan}
+\end{equation}
+dengan $P$ adalah tekanan, $F$ adalah gaya, dan $A$ adalah luas
+permukaan. Persamaan lebih dari satu baris dapat ditulis dengan
+lingkungan \texttt{align}, seperti persamaan~\eqref{eq:dua} dan
+\eqref{eq:tiga}.
+\begin{align}
+  v &= \frac{\Delta s}{\Delta t} \label{eq:dua}\\
+  a &= \frac{\Delta v}{\Delta t} \label{eq:tiga}
+\end{align}
+
+\subsection{Pustaka III Bagian 2}
+
+Isi sub-sub bab berikutnya.
+
+\section{Penelitian Terdahulu}
+
+Rangkuman penelitian terdahulu yang berkaitan dengan penelitian ini
+disajikan pada Tabel~\ref{tab:penelitian-terdahulu}. Penelitian diurutkan
+berdasarkan tahun publikasi.
+
+% CONTOH TABEL LEBAR DENGAN TEKS PANJANG (tabularx, kolom X membungkus teks)
+\begin{table}[H]
+  \centering
+  \caption{Penelitian Terdahulu}
+  \label{tab:penelitian-terdahulu}
+  \small
+  \begin{tabularx}{\textwidth}{@{}c >{\raggedright\arraybackslash}p{0.25\textwidth} >{\raggedright\arraybackslash}X@{}}
+    \toprule
+    \textbf{No.} & \textbf{Nama dan Tahun Publikasi} & \centering\arraybackslash\textbf{Hasil} \\
+    \midrule
+    1 & \citet{Smith2017} & \textbf{Metode:} \textit{Cyclical Learning Rate}.
+        \textbf{Hasil:} akurasi tercapai dengan jumlah iterasi lebih sedikit. \\
+    2 & \citet{Bird2024} & \textbf{Metode:} CNN pada dataset CIFAKE.
+        \textbf{Hasil:} citra sintetis dapat dikenali dengan akurasi tinggi. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}

@@ -1,0 +1,93 @@
+% =====================================================================
+%  BAB 3 METODE PENELITIAN  (Skripsi)
+% ---------------------------------------------------------------------
+%  Isi wajib: garis besar penelitian, diagram alir/flowchart, prosedur
+%  penelitian, variabel penelitian, dan (KHUSUS PROPOSAL) rencana jadwal
+%  penelitian. Sub bab Rencana Jadwal otomatis hilang pada LAPORAN.
+% =====================================================================
+
+\chapter{METODE PENELITIAN}
+\label{bab:metode}
+
+Bab ini berisi deskripsi singkat isi BAB 3. Konten wajib meliputi garis
+besar penelitian, diagram alir penelitian, prosedur penelitian, dan
+variabel penelitian.
+
+\section{Garis Besar Penelitian}
+
+Garis besar penelitian berisi penjelasan umum dan rangkuman metode
+penelitian yang digunakan, kira-kira sepanjang satu halaman.
+
+\section{Diagram Alir Penelitian}
+
+Tahapan penelitian secara umum disajikan pada
+Gambar~\ref{fig:diagram-alir}.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{contoh-diagram-alir.png}
+  \caption{Diagram alir penelitian}
+  \label{fig:diagram-alir}
+\end{figure}
+
+\section{Prosedur Penelitian}
+
+\subsection{Prosedur A}
+
+Langkah awal dalam tahap ini adalah menyusun \dots
+
+\subsection{Prosedur B}
+
+Langkah awal dalam tahap ini adalah menyusun \dots
+
+\section{Variabel Penelitian}
+
+Variabel yang digunakan dalam penelitian ini disajikan pada
+Tabel~\ref{tab:variabel}.
+
+\begin{table}[H]
+  \centering
+  \caption{Variabel Penelitian}
+  \label{tab:variabel}
+  \begin{tabular}{cc}
+    \toprule
+    \textbf{Variabel} & \textbf{Variasi Nilai} \\
+    \midrule
+    A & A1; A2; A3 \\
+    B & B1; B2; B3 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ---------------------------------------------------------------------
+% RENCANA JADWAL -- hanya muncul jika \jenisdokumen = PROPOSAL
+% ---------------------------------------------------------------------
+\ifproposal
+\section{Rencana Jadwal Penelitian}
+
+Rencana jadwal pelaksanaan penelitian, mulai dari seminar proposal hingga
+penyusunan laporan dan Sidang TA, disajikan pada Tabel~\ref{tab:jadwal}.
+
+% CONTOH TABEL JADWAL (Gantt). \y = sel berwarna (kegiatan berjalan)
+\newcommand{\y}{\cellcolor{black!35}}
+\begin{table}[H]
+  \centering
+  \caption{Rencana Jadwal Penelitian}
+  \label{tab:jadwal}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}l*{6}{>{\centering\arraybackslash}p{0.8cm}}@{}}
+    \toprule
+    \multirow{2}{*}{\textbf{Kegiatan}} & \multicolumn{6}{c}{\textbf{Bulan ke-}} \\
+    \cmidrule(l){2-7}
+     & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} \\
+    \midrule
+    Seminar proposal          & \y &    &    &    &    &    \\
+    Pengumpulan data          & \y & \y &    &    &    &    \\
+    Pengolahan dan analisis   &    & \y & \y & \y &    &    \\
+    Penyusunan laporan        &    &    &    & \y & \y &    \\
+    Sidang Tugas Akhir        &    &    &    &    &    & \y \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+\fi

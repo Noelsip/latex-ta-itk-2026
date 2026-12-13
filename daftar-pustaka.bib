@@ -1,0 +1,94 @@
+% =====================================================================
+%  DAFTAR PUSTAKA (database BibTeX)
+% ---------------------------------------------------------------------
+%  Panduan ITK mewajibkan aplikasi pengolah referensi (Mendeley, Zotero,
+%  EndNote, dll.). Cara paling mudah:
+%    Mendeley : pilih referensi -> klik kanan -> Export -> BibTeX (*.bib)
+%    Zotero   : pilih referensi -> klik kanan -> Export Items -> BibTeX
+%  lalu timpa/isi file ini dengan hasil ekspor tersebut.
+%
+%  Setiap entri punya "kunci" (contoh: LeCun2015). Kunci inilah yang
+%  dipanggil di teks dengan \citep{LeCun2015} atau \citet{LeCun2015}.
+%
+%  HANYA referensi yang dikutip di teks yang akan muncul di Daftar
+%  Pustaka (sesuai aturan: semua yang dikutip harus ada di daftar
+%  pustaka dan sebaliknya).
+%
+%  Penulisan nama penulis: pisahkan dengan "and", bukan koma.
+%     author = {Goodfellow, Ian and Bengio, Yoshua and Courville, Aaron}
+%  Nama lembaga ditulis dalam kurung kurawal ganda agar tidak dibalik:
+%     author = {{Institut Teknologi Kalimantan}}
+% =====================================================================
+
+% ---------- Artikel jurnal ----------
+@article{LeCun2015,
+  author  = {LeCun, Yann and Bengio, Yoshua and Hinton, Geoffrey},
+  title   = {Deep Learning},
+  journal = {Nature},
+  year    = {2015},
+  volume  = {521},
+  number  = {7553},
+  pages   = {436--444},
+  doi     = {10.1038/nature14539}
+}
+
+@article{Bird2024,
+  author  = {Bird, Jordan J. and Lotfi, Ahmad},
+  title   = {CIFAKE: Image Classification and Explainable Identification of AI-Generated Synthetic Images},
+  journal = {IEEE Access},
+  year    = {2024},
+  volume  = {12},
+  pages   = {15642--15657},
+  doi     = {10.1109/ACCESS.2024.3356122}
+}
+
+% ---------- Buku ----------
+@book{Goodfellow2016,
+  author    = {Goodfellow, Ian and Bengio, Yoshua and Courville, Aaron},
+  title     = {Deep Learning},
+  publisher = {MIT Press},
+  year      = {2016},
+  address   = {Cambridge}
+}
+
+% ---------- Prosiding / makalah konferensi ----------
+@inproceedings{Smith2017,
+  author    = {Smith, Leslie N.},
+  title     = {Cyclical Learning Rates for Training Neural Networks},
+  booktitle = {2017 IEEE Winter Conference on Applications of Computer Vision (WACV)},
+  year      = {2017},
+  pages     = {464--472},
+  publisher = {IEEE},
+  address   = {Santa Rosa},
+  doi       = {10.1109/WACV.2017.58}
+}
+
+% ---------- Dokumen lembaga / pedoman ----------
+@manual{ITK2025Panduan,
+  author       = {{Institut Teknologi Kalimantan}},
+  title        = {Panduan Kepenulisan Tugas Akhir},
+  organization = {Institut Teknologi Kalimantan},
+  address      = {Balikpapan},
+  year         = {2025}
+}
+
+% ---------- Situs web ----------
+@misc{EYD2022,
+  author  = {{Badan Pengembangan dan Pembinaan Bahasa}},
+  title   = {Ejaan Bahasa Indonesia yang Disempurnakan Edisi Kelima},
+  year    = {2022},
+  url     = {https://ejaan.kemdikbud.go.id/},
+  urldate = {1 Desember 2026}
+}
+
+% ---------- Contoh jenis lain (hapus tanda % untuk memakai) ----------
+%  Tambahkan tanda "at" di depan jenis entri ketika dipakai (lihat contoh di atas).
+%  mastersthesis{Nama2024,   -> tesis S2  (jenis bawaan: Tesis)
+%  phdthesis{Nama2024,       -> disertasi (jenis bawaan: Disertasi)
+%   author = {Nama, Penulis},
+%   title  = {Judul Tesis},
+%   school = {Institut Teknologi Kalimantan},
+%   address= {Balikpapan},
+%   type   = {Skripsi},             % ganti jenisnya bila perlu
+%   year   = {2024}
+% }

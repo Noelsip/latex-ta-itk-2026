@@ -1,0 +1,33 @@
+% =====================================================================
+%  RIWAYAT PENULIS (khusus LAPORAN) -- ubah isinya
+% ---------------------------------------------------------------------
+%  Sesuai Template Laporan TA ITK 2025: pas foto di kiri, teks riwayat di
+%  sebelah kanan dan bawahnya.
+%  Foto: simpan sebagai gambar/foto-penulis.jpg (atau .png), rasio 4x6.
+%  Jika belum ada, kotak bertuliskan "FOTO" ditampilkan sebagai tempat.
+% =====================================================================
+
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{RIWAYAT PENULIS}
+\thispagestyle{plain}
+\judulmanual{RIWAYAT PENULIS}
+
+\begin{wrapfigure}{l}{3.3cm}
+  \vspace{-10pt}
+  \IfFileExists{gambar/foto-penulis.jpg}{%
+    \includegraphics[width=3cm,height=4.5cm]{foto-penulis.jpg}}{%
+  \IfFileExists{gambar/foto-penulis.png}{%
+    \includegraphics[width=3cm,height=4.5cm]{foto-penulis.png}}{%
+    \fbox{\parbox[c][4.3cm][c]{2.8cm}{\centering FOTO}}}}
+  \vspace{-12pt}
+\end{wrapfigure}
+
+\noindent\namamahasiswa\ lahir di Balikpapan pada 1 Januari 2004. Pada
+tahun 2022 terdaftar sebagai mahasiswa Institut Teknologi Kalimantan (ITK)
+di Program Studi S1-\prodi. \namamahasiswa\ menamatkan pendidikan sekolah
+dasar di SD Xxxx (2010--2016), sekolah menengah pertama di SMP Negeri Xxxx
+(2016--2019), dan sekolah menengah atas di SMA Negeri Xxxx (2019--2022).
+Semasa menjadi mahasiswa ITK, \namamahasiswa\ telah menyelesaikan
+penelitian yang berjudul ``\judul'' di bawah bimbingan \pembimbingsatu\
+dan \pembimbingdua.

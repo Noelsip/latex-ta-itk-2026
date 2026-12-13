@@ -1,0 +1,74 @@
+% =====================================================================
+%  BAB 4 HASIL DAN PEMBAHASAN  (Skripsi, khusus LAPORAN)
+% ---------------------------------------------------------------------
+%  Isi: hasil penelitian dan pembahasan untuk menjawab tujuan penelitian
+%  dan hipotesis; menyajikan data, menganalisis temuan, serta
+%  mengaitkannya dengan teori atau penelitian sebelumnya.
+%  Bab ini berisi CONTOH GAMBAR BERDAMPINGAN dan TABEL PANJANG.
+% =====================================================================
+
+\chapter{HASIL DAN PEMBAHASAN}
+\label{bab:hasil}
+
+Bab ini menyajikan hasil penelitian dan pembahasannya. Rujukan ke bab
+lain ditulis dengan \verb|Bab~\ref{bab:metode}|, menghasilkan
+Bab~\ref{bab:metode}; rujukan ke sub bab menghasilkan
+Subbab~\ref{sec:latar-belakang}.
+
+\section{Hasil dan Pembahasan I}
+
+Hasil pengujian setiap skenario ditampilkan pada Gambar~\ref{fig:dua}.
+Gambar~\ref{fig:dua-a} memperlihatkan perkembangan akurasi, sedangkan
+Gambar~\ref{fig:dua-b} memperlihatkan perbandingan nilai antarskenario.
+
+% CONTOH DUA GAMBAR BERDAMPINGAN (subfigure) -> a) dan b)
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{contoh-grafik-a.png}
+    \caption{Akurasi tiap \textit{epoch}}
+    \label{fig:dua-a}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{contoh-grafik-b.png}
+    \caption{Nilai tiap skenario}
+    \label{fig:dua-b}
+  \end{subfigure}
+  \caption{Contoh dua gambar berdampingan}
+  \label{fig:dua}
+\end{figure}
+
+\section{Hasil dan Pembahasan II}
+
+Tabel yang terlalu panjang dapat diputus dan dilanjutkan ke halaman
+berikutnya. Setiap potongan tabel wajib memiliki kepala tabel (Panduan
+3.5.h). Lingkungan \texttt{longtable} melakukannya secara otomatis,
+seperti pada Tabel~\ref{tab:panjang}.
+
+% CONTOH TABEL PANJANG (longtable) -- JANGAN dibungkus \begin{table}
+\begin{longtable}{@{}ccc@{}}
+  \caption{Contoh tabel panjang yang berlanjut ke halaman berikutnya}
+  \label{tab:panjang}\\
+  \toprule
+  \textbf{No.} & \textbf{Parameter} & \textbf{Nilai} \\
+  \midrule
+  \endfirsthead
+  \multicolumn{3}{l}{\small\textit{Lanjutan Tabel \thetable}} \\
+  \toprule
+  \textbf{No.} & \textbf{Parameter} & \textbf{Nilai} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endlastfoot
+  1 & Parameter 1 & 0,91 \\
+  2 & Parameter 2 & 0,88 \\
+  3 & Parameter 3 & 0,93 \\
+  4 & Parameter 4 & 0,87 \\
+  5 & Parameter 5 & 0,90 \\
+\end{longtable}
+
+Angka desimal dalam bahasa Indonesia memakai koma, misalnya 0,91, dan
+pemisah ribuan memakai titik, misalnya 120.000.

@@ -1,0 +1,78 @@
+% =====================================================================
+%  BAB 3 RANCANGAN PROYEK  (Proyek)
+% ---------------------------------------------------------------------
+%  Sub bab mengikuti Template Laporan TA ITK 2025 bentuk Proyek.
+%  Cara menulis tabel, gambar, persamaan, dan sitasi: lihat README.md
+%  bagian "Contoh Penulisan".
+% =====================================================================
+
+\chapter{RANCANGAN PROYEK}
+\label{bab:rancangan}
+
+Bab ini menguraikan garis besar proyek, diagram alir, prosedur, desain, sumber daya, dan (khusus proposal) rencana jadwal. Jika proyek bersifat kolaboratif, kontribusi mitra turut dijelaskan.
+
+\section{Garis Besar Proyek}
+
+Berikan gambaran singkat tentang kegiatan dan hasil yang ingin dicapai. Bagian ini menjadi dasar penyusunan diagram alir.
+
+\section{Diagram Alir}
+
+Sajikan alur kerja proyek dalam bentuk diagram alir seperti pada Gambar~\ref{fig:diagram-alir}. Setiap tahapan dijabarkan pada sub bab Prosedur.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{contoh-diagram-alir.png}
+  \caption{Diagram alir proyek}
+  \label{fig:diagram-alir}
+\end{figure}
+
+\section{Prosedur}
+
+Uraikan setiap tahapan pada diagram alir secara rinci, termasuk langkah teknis, persyaratan operasional, kondisi proses, dan kontrol kualitas.
+
+\section{Desain}
+
+Jelaskan rancangan teknis atau konseptual proyek, misalnya spesifikasi desain, diagram sistem, skema, atau \textit{blueprint}.
+
+\section{Sumber Daya}
+
+Jelaskan sumber daya yang dibutuhkan sebagai berikut.
+
+\begin{enumerate}
+  \item Sumber daya manusia: tim pelaksana, peran, dan keahlian.
+  \item Material atau bahan.
+  \item Alat dan perangkat (perangkat lunak dan perangkat keras).
+  \item Anggaran (opsional, dapat dipindahkan ke lampiran).
+\end{enumerate}
+
+
+% ---------------------------------------------------------------------
+% RENCANA JADWAL -- hanya muncul jika \jenisdokumen = PROPOSAL
+% ---------------------------------------------------------------------
+\ifproposal
+\section{Rencana Jadwal}
+
+Rencana pelaksanaan proyek disajikan pada Tabel~\ref{tab:jadwal}.
+
+\newcommand{\y}{\cellcolor{black!35}}
+\begin{table}[H]
+  \centering
+  \caption{Rencana Jadwal Proyek}
+  \label{tab:jadwal}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}l*{6}{>{\centering\arraybackslash}p{0.8cm}}@{}}
+    \toprule
+    \multirow{2}{*}{\textbf{Kegiatan}} & \multicolumn{6}{c}{\textbf{Bulan ke-}} \\
+    \cmidrule(l){2-7}
+     & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} \\
+    \midrule
+    Perencanaan            & \y &    &    &    &    &    \\
+    Pengadaan bahan/alat   & \y & \y &    &    &    &    \\
+    Implementasi           &    & \y & \y & \y &    &    \\
+    Pengujian              &    &    &    & \y & \y &    \\
+    Penyusunan laporan     &    &    &    &    & \y & \y \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+\fi

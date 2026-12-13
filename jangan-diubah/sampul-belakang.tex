@@ -1,0 +1,40 @@
+% =====================================================================
+%  SAMPUL BELAKANG -- BIODATA PENULIS (khusus LAPORAN)
+% ---------------------------------------------------------------------
+%  Mengikuti halaman ke-3 Template Cover TA ITK (s.itk.ac.id/cover_ta):
+%  "Biodata Penulis" Arial tebal 14 pt; Nama, Tempat Tanggal Lahir,
+%  Alamat, dan Email Arial 12 pt; pas foto 4x6.
+%  Data diambil dari identitas.tex. Foto dari gambar/foto-penulis.jpg
+%  (atau .png). Bagian dari sistem template; tidak perlu diubah.
+% =====================================================================
+
+\cleardoublepage
+\thispagestyle{empty}
+\tanpawatermark
+\latarhalaman{jangan-diubah/latar-sampul-belakang.jpg}
+
+% Pas foto tepat di atas kotak "PAS FOTO 4X6" pada gambar latar
+\newcommand{\fotopenulisbelakang}[1]{%
+  \AddToShipoutPictureFG*{\AtPageLowerLeft{%
+    \put(\LenToUnit{2.95cm},\LenToUnit{17.72cm}){%
+      \includegraphics[width=4cm,height=6cm]{#1}}}}}
+\IfFileExists{gambar/foto-penulis.jpg}{\fotopenulisbelakang{foto-penulis.jpg}}{%
+  \IfFileExists{gambar/foto-penulis.png}{\fotopenulisbelakang{foto-penulis.png}}{}}
+
+% Teks biodata di sebelah kanan kotak foto
+\AddToShipoutPictureFG*{\AtPageLowerLeft{%
+  \put(\LenToUnit{7.8cm},\LenToUnit{23.5cm}){%
+    \begin{minipage}[t]{10.5cm}
+      \hurufsampul\raggedright
+      {\fontsize{14}{17}\selectfont\bfseries Biodata Penulis\par}
+      \vspace{10pt}
+      {\fontsize{12}{16}\selectfont
+       \begin{tabular}{@{}l@{\hspace{0.5em}}l@{\hspace{0.5em}}p{5.2cm}@{}}
+         Nama                 & : & \namamahasiswa \\
+         Tempat Tanggal Lahir & : & \tempattanggallahir \\
+         Alamat               & : & \alamat \\
+         Email                & : & \email \\
+       \end{tabular}\par}
+    \end{minipage}}}}
+
+\null

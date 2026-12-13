@@ -1,0 +1,91 @@
+% =====================================================================
+%  KELAS.TEX -- kelas dokumen, paket, format, dan perintah bantu
+%  (bagian dari sistem template; tidak perlu diubah)
+% =====================================================================
+
+% Cetak satu sisi atau bolak-balik (dari identitas.tex)
+\newcommand{\ya}{ya}
+\ifx\cetakbolakbalik\ya
+  \PassOptionsToClass{twoside}{report}
+\else
+  \PassOptionsToClass{oneside}{report}
+\fi
+\documentclass[12pt,a4paper,openany]{report}
+
+
+% --- Huruf: Times New Roman 12 pt (txfonts dimuat setelah amsmath)
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+
+% --- Bahasa Indonesia (Daftar Isi, Gambar, Tabel, tanggal, pemenggalan)
+\usepackage[main=indonesian,english,provide=*]{babel}
+
+% --- Warna (opsi table: sel tabel berwarna) -- dimuat lebih awal
+\usepackage[table]{xcolor}
+
+% --- Logika pilihan (ya/tidak, PROPOSAL/LAPORAN, dll.)
+\usepackage{etoolbox}
+\usepackage{ifthen}
+\usepackage{calc}
+
+% --- Ukuran kertas & margin (Panduan ITK 3.1)
+%     A4; dalam/kiri 4 cm, luar/kanan 3 cm, atas 3 cm, bawah 3 cm.
+%     Nomor halaman kira-kira 1,5 cm dari tepi bawah kertas.
+\usepackage[a4paper,
+            inner=4cm, outer=3cm,
+            top=3cm, bottom=3cm,
+            headheight=15pt, headsep=0.8cm,
+            footskip=1.5cm]{geometry}
+
+% --- Spasi, paragraf, daftar
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{enumitem}
+
+% --- Gambar
+\usepackage{graphicx}
+\graphicspath{{gambar/}{jangan-diubah/}}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{caption}
+\usepackage[labelformat=simple]{subcaption}
+\usepackage{placeins}
+
+% --- Tabel
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{makecell}
+
+% --- Rumus matematika + huruf Times (txfonts: Times untuk teks & rumus)
+\usepackage{amsmath}
+\usepackage{txfonts}
+
+% --- Header/footer, judul bab, daftar isi
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tocloft}
+
+% --- Latar halaman (sampul, watermark), transparansi, sisipan PDF
+\usepackage{eso-pic}
+\usepackage{transparent}
+\usepackage{pdfpages}
+
+% --- Kode program, alamat web
+\usepackage{listings}
+\usepackage{url}
+
+% --- Sitasi HARVARD (nama, tahun) -- Panduan ITK 3.7
+\usepackage[round,authoryear]{natbib}
+
+% --- Tautan di PDF (dimuat paling akhir)
+\usepackage[hidelinks,bookmarks=true,bookmarksnumbered=true,
+            hypertexnames=false]{hyperref}
+
+% --- Tambahkan paket milikmu di bawah ini ---------------------------
+
+\input{jangan-diubah/perintah}
+\input{jangan-diubah/format}

@@ -1,0 +1,66 @@
+% =====================================================================
+%  LAMPIRAN -- ubah isinya
+% ---------------------------------------------------------------------
+%  Lampiran berisi data pelengkap yang menunjang tugas akhir tetapi tidak
+%  dicantumkan di isi, misalnya tabulasi data, metode perhitungan, data
+%  sekunder, kode program, atau daftar istilah (Panduan 2.3.b & 3.2.c).
+%
+%  Setiap lampiran dimulai dengan:
+%     \lampiran{A}{Judul Lampiran}
+%  Halaman baru berjudul "LAMPIRAN A" otomatis dibuat dan masuk Daftar
+%  Isi. Gambar/tabel/kode di dalamnya bernomor A.1, A.2, dan seterusnya.
+%  Judul boleh dikosongkan: \lampiran{B}{}
+%
+%  Ingin menyisipkan file PDF (misalnya formulir atau sertifikat)?
+%     \includepdf[pages=-, pagecommand={\thispagestyle{plain}}]{gambar/nama-file.pdf}
+% =====================================================================
+
+% ---------------------------------------------------------------------
+\lampiran{A}{Contoh Kode Program}
+% ---------------------------------------------------------------------
+
+Potongan kode program utama dapat dicantumkan seperti
+Kode~\ref{kode:contoh}. Bahasa lain: \texttt{language=Java},
+\texttt{C}, \texttt{[Sharp]C}, \texttt{PHP}, \texttt{SQL}, dan
+sebagainya.
+
+\begin{lstlisting}[language=Python, caption={Contoh fungsi Python}, label={kode:contoh}]
+def hitung_tekanan(gaya, luas):
+    # Menghitung tekanan P = F / A
+    if luas <= 0:
+        raise ValueError("Luas harus lebih besar dari nol.")
+    return gaya / luas
+
+print(hitung_tekanan(100, 4))
+\end{lstlisting}
+
+% ---------------------------------------------------------------------
+\lampiran{B}{Daftar Istilah}
+% ---------------------------------------------------------------------
+
+Istilah asing yang digunakan dalam naskah beserta penjelasannya
+disajikan pada Tabel~\ref{tab:istilah}.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.3\textwidth}
+                    >{\raggedright\arraybackslash}p{0.62\textwidth}@{}}
+  \caption{Daftar istilah}\label{tab:istilah}\\
+  \toprule
+  \textbf{Istilah} & \textbf{Penjelasan} \\
+  \midrule
+  \endfirsthead
+  \multicolumn{2}{l}{\small\textit{Lanjutan Tabel \thetable}} \\
+  \toprule
+  \textbf{Istilah} & \textbf{Penjelasan} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endlastfoot
+  \textit{Dataset}       & Kumpulan data yang digunakan dalam penelitian. \\
+  \textit{Learning rate} & Besar langkah pembaruan bobot pada setiap iterasi pelatihan. \\
+\end{longtable}
+
+% ---------------------------------------------------------------------
+\lampiran{C}{}
+% ---------------------------------------------------------------------
+
+Isi Lampiran C.
