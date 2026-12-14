@@ -1,0 +1,2 @@
+Simpan gambar yang khusus dipakai di artikel di folder ini.
+Gambar dari folder gambar/ milik TA juga bisa langsung dipakai.

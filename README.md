@@ -18,6 +18,7 @@ latex-itk-2026/
 │
 ├── main.tex             ← file yang dikompilasi (tidak perlu diubah)
 ├── build/               ← hasil kompilasi + PDF (muncul otomatis)
+├── artikel/             ← artikel ilmiah dari TA (lihat artikel/BACA-SAYA.md)
 ├── bab-proyek/          ← kerangka bab untuk TA bentuk Proyek
 ├── bab-prototipe/       ← kerangka bab untuk TA bentuk Prototipe
 └── jangan-diubah/       ← sistem template (sampul, format, dll.)
@@ -93,6 +94,19 @@ Pilih salah satu cara:
 Semua file hasil kompilasi (`.aux`, `.log`, `.bbl`, dan lainnya) masuk ke folder **`build/`**, sehingga folder utama tetap bersih. PDF hasilnya ada di **`build/main.pdf`**.
 
 > Jangan kompilasi dengan perintah `pdflatex main` secara langsung, karena file sampahnya akan masuk ke folder utama. Selalu gunakan `latexmk` atau tombol build di VS Code.
+
+---
+
+## Artikel ilmiah
+
+Panduan Bab 4 mewajibkan artikel ilmiah 6–8 halaman dari TA. Folder **`artikel/`** sudah disiapkan.
+Judul, nama, dan daftar pustaka otomatis diambil dari TA-mu.
+
+1. Isi penulis dan email di `artikel/identitas-artikel.tex`.
+2. Tulis abstrak di `artikel/abstrak-artikel.tex` dan isi artikel di `artikel/isi-artikel.tex`.
+3. Buka `artikel/artikel.tex` di VS Code lalu simpan (Ctrl+S). PDF-nya ada di `artikel/build/artikel.pdf`.
+
+Petunjuk lengkap ada di `artikel/BACA-SAYA.md`.
 
 ---
 

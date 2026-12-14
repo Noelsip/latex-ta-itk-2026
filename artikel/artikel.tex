@@ -1,0 +1,28 @@
+% =====================================================================
+%  ARTIKEL ILMIAH TUGAS AKHIR -- file yang dikompilasi
+%  Sesuai Panduan Kepenulisan TA ITK 2025, Bab 4. Tidak perlu diubah.
+%
+%  Yang kamu ubah:
+%    1. identitas-artikel.tex  -> penulis, email, opsi
+%    2. abstrak-artikel.tex    -> abstrak & abstract
+%    3. isi-artikel.tex        -> isi artikel
+%  Referensi diambil dari daftar-pustaka.bib milik TA-mu.
+% =====================================================================
+
+\input{identitas-artikel}
+\documentclass[11pt,a4paper]{article}
+\input{gaya-artikel}
+
+\begin{document}
+
+\kepalaartikel
+\ifdefstring{\pakaiabstrak}{ya}{\input{abstrak-artikel}}{}
+
+\begin{isiartikel}
+  \input{isi-artikel}
+
+  \bibliographystyle{\gayapustaka}
+  \bibliography{\filepustaka}
+\end{isiartikel}
+
+\end{document}

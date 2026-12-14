@@ -1,0 +1,41 @@
+% =====================================================================
+%  LANGKAH 1 -- IDENTITAS ARTIKEL
+% ---------------------------------------------------------------------
+%  Judul, nama, prodi, jurusan, dan fakultas otomatis diambil dari
+%  identitas.tex milik TA (folder di atas). Di sini kamu cukup mengisi
+%  daftar penulis, email, dan opsi tampilan.
+% =====================================================================
+
+\input{../identitas}
+
+
+% ----- Penulis (Panduan 4.2) ----------------------------------------
+%  - Penulis pertama = mahasiswa; berikutnya biasanya dosen pembimbing.
+%  - Nama TANPA gelar akademik. Nama yang panjang boleh disingkat pada
+%    nama depan/tengah; nama belakang tetap utuh.
+%  - Tanda * menandai penulis yang emailnya dicantumkan.
+\newcommand{\penulis}{\namamahasiswa\textsuperscript{*}, Nama Pembimbing Utama, Nama Pembimbing Pendamping}
+
+% Email cukup milik penulis pertama
+\newcommand{\emailpenulis}{nim@student.itk.ac.id}
+
+% Afiliasi: program studi, fakultas, kampus, dan alamat
+\newcommand{\afiliasi}{Program Studi \prodi, Jurusan \jurusan,\\
+  Fakultas \fakultas, Institut Teknologi Kalimantan\\
+  Jl. Soekarno-Hatta Km. 15, Karang Joang, Balikpapan, Kalimantan Timur 76127}
+
+
+% ----- Opsi (ya / tidak) --------------------------------------------
+
+% Abstrak tidak disebut di Panduan Bab 4, tetapi lazim pada artikel
+% ilmiah. Ubah ke "tidak" jika pembimbingmu tidak memintanya.
+\newcommand{\pakaiabstrak}{ya}
+
+% Isi artikel dua kolom seperti format jurnal
+\newcommand{\duakolom}{tidak}
+
+
+% ----- Sumber referensi & gambar TA (tidak perlu diubah) -------------
+\newcommand{\filepustaka}{daftar-pustaka}           % ../daftar-pustaka.bib
+\newcommand{\gayapustaka}{jangan-diubah/harvard-itk} % gaya Harvard yang sama dengan TA
+\newcommand{\foldergambarta}{../gambar/}                % gambar milik TA

@@ -1,0 +1,116 @@
+% =====================================================================
+%  LANGKAH 3 -- ISI ARTIKEL
+% ---------------------------------------------------------------------
+%  Ketentuan Panduan Kepenulisan TA ITK 2025 (Bab 4):
+%   - Artikel merupakan bagian atau keseluruhan dari Tugas Akhir.
+%   - Panjang 6--8 halaman.
+%   - Harus direview dan disetujui minimal oleh dosen pembimbing.
+%   - Batas similarity artikel maksimal 20% (Pedoman Pelaksanaan TA).
+%  Struktur di bawah mengikuti subbab 4.3--4.8 panduan. Teks contoh
+%  hanya petunjuk; hapus dan ganti dengan tulisanmu.
+%  Cara menulis gambar, tabel, persamaan, dan sitasi sama dengan TA
+%  (lihat README.md di folder utama), tetapi lebar gambar/tabel pakai
+%  \linewidth agar tetap pas jika artikel dibuat dua kolom.
+% =====================================================================
+
+% ---------------------------------------------------------------------
+\section{Pendahuluan}
+% ---------------------------------------------------------------------
+
+\subsection{Latar Belakang dan Perumusan Masalah}
+
+Uraikan alasan pemilihan judul, argumentasi, dan hal yang membuat
+masalah ini menarik untuk dibahas \citep{LeCun2015}. Lanjutkan dengan
+permasalahan yang menjadi fokus artikel serta batasan masalahnya agar
+pembahasan tidak melebar.
+
+\subsection{Tujuan}
+
+Tuliskan tujuan penelitian yang berhubungan dengan judul dan untuk
+membuktikan teori yang digunakan.
+
+\subsection{Manfaat}
+
+Jelaskan manfaat hasil penelitian bagi peneliti, objek penelitian,
+masyarakat, dan ilmu pengetahuan.
+
+% Hipotesis HANYA untuk penelitian kuantitatif. Hapus subbab ini jika
+% penelitianmu tidak kuantitatif.
+\subsection{Hipotesis}
+
+Tuliskan jawaban sementara atas permasalahan yang akan diuji atau
+dibuktikan kebenarannya.
+
+% ---------------------------------------------------------------------
+\section{Tinjauan Pustaka}
+% ---------------------------------------------------------------------
+
+Bahas teori dan hasil penelitian yang berkaitan atau mendukung artikel,
+baik dari jurnal nasional maupun internasional
+\citep{Goodfellow2016,Bird2024}. Hubungan antarvariabel dapat dituliskan
+dalam persamaan, misalnya persamaan~\eqref{eq:contoh-artikel}.
+\begin{equation}
+  P = \frac{F}{A}
+  \label{eq:contoh-artikel}
+\end{equation}
+
+% ---------------------------------------------------------------------
+\section{Metodologi}
+% ---------------------------------------------------------------------
+
+Uraikan secara singkat tetapi jelas bagaimana penelitian dilaksanakan:
+data, alat, tahapan, dan cara analisis. Alur penelitian dapat
+digambarkan seperti Gambar~\ref{fig:alur-artikel}.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\linewidth]{contoh-diagram-alir.png}
+  \caption{Alur penelitian}
+  \label{fig:alur-artikel}
+\end{figure}
+
+% ---------------------------------------------------------------------
+\section{Hasil dan Pembahasan}
+% ---------------------------------------------------------------------
+
+Bagian terpenting artikel. Sajikan hasil penelitian, lalu analisis dan
+kaitkan dengan teori atau penelitian sebelumnya \citep{Smith2017}.
+Ringkasan hasil dapat disajikan seperti Tabel~\ref{tab:hasil-artikel}.
+Hasil dan pembahasan boleh dipisah menjadi dua bagian; jika disatukan,
+uraikan secara urut dan jelas.
+
+\begin{table}[H]
+  \centering
+  \caption{Contoh tabel hasil}
+  \label{tab:hasil-artikel}
+  \small
+  \begin{tabular}{lcc}
+    \toprule
+    \textbf{Skenario} & \textbf{Akurasi} & \textbf{\textit{Loss}} \\
+    \midrule
+    A & 0,91 & 0,21 \\
+    B & 0,94 & 0,15 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ---------------------------------------------------------------------
+% Kesimpulan tidak disebut di Panduan Bab 4, tetapi lazim ada pada
+% artikel ilmiah. Hapus jika pembimbingmu tidak memintanya.
+\section{Kesimpulan}
+% ---------------------------------------------------------------------
+
+Tuliskan kesimpulan yang menjawab tujuan penelitian secara ringkas.
+
+% ---------------------------------------------------------------------
+% Ucapan terima kasih bersifat opsional (Panduan 4.7). Hapus jika tidak
+% diperlukan.
+\section*{Ucapan Terima Kasih}
+% ---------------------------------------------------------------------
+
+Ucapan terima kasih kepada pihak yang membantu penelitian, misalnya
+pemberi dana, penyedia data, atau sarana penunjang.
+
+% Daftar Pustaka muncul otomatis setelah bagian ini (hanya referensi
+% yang dikutip). Panduan 4.8: semua sumber yang disitasi harus ada di
+% daftar pustaka dan sebaliknya.
